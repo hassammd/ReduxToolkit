@@ -1,0 +1,257 @@
+.container {
+  width: 1280px;
+  max-width: 100%;
+  padding: 0px 15px;
+  margin: 0 auto;
+}
+a {
+  text-decoration: none;
+}
+.navbar {
+  border-bottom: 1px solid rgb(219, 219, 219);
+  position: sticky;
+  top: 0px;
+  z-index: 99999;
+  background-color: #ffff;
+}
+Header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 15px 40px;
+}
+.navLinks ul li {
+  cursor: pointer;
+}
+.logo {
+  margin: 0px;
+  padding: 0px;
+  color: #42bad5;
+}
+.navLinks ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  margin: 0px;
+}
+.cart_icon {
+  font-size: 20px;
+  position: relative;
+  color: #42bad5;
+}
+.cart_icon_wrapper {
+  position: relative;
+  cursor: pointer;
+}
+.cart_count {
+  position: absolute;
+  top: -9px;
+  right: -10px;
+  font: 10px;
+  background-color: red;
+  height: 20px;
+  width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  border-radius: 20px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product_card {
+  width: 17%;
+  border: 1px solid #f7f7f7;
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  cursor: pointer;
+}
+
+.product_card figure {
+  width: 150px;
+  height: 150px;
+  margin: 0px;
+  margin-bottom: 35px;
+}
+
+.product_card figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product_card h3 {
+  font-size: 15px;
+  margin: 0px;
+  text-align: left;
+  width: 100%;
+  font-weight: 500;
+}
+
+.product_catagory {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 0px;
+}
+.price {
+  width: 100%;
+  font-weight: 500;
+  text-align: left;
+  margin-top: auto;
+}
+.rating_star {
+  color: #ffd41d;
+}
+.star_rating {
+  width: 100%;
+  text-align: left;
+}
+.add_to_cart_btn {
+  width: 100%;
+  margin-top: auto;
+  background-color: #42bad5;
+  color: #fff;
+}
+
+.cart_header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(219, 219, 219);
+}
+.cart_page_parent {
+  display: grid;
+  padding: 50px;
+  grid-template-columns: 70% 30%;
+}
+.cart_page_left {
+  padding: 35px;
+}
+.order_summary {
+  background-color: rgb(245, 245, 245);
+  padding: 35px;
+}
+.order_summary .order_summary_title {
+  display: block;
+  border-bottom: 1px solid rgb(219, 219, 219);
+}
+table {
+  width: 100%;
+}
+.cart_quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.qty_count {
+  border: 1px solid #000;
+  padding: 0px 10px;
+  font-size: 16px;
+}
+.decrease_cart,
+.increase_cart {
+  font-size: 24px;
+  font-weight: 500;
+  cursor: pointer;
+}
+table tbody tr td {
+  padding: 10px 0px 40px;
+}
+table tbody tr td {
+  text-align: center;
+}
+table thead tr th {
+  color: #c1bebe;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+table thead tr th:first-child {
+  width: 40%;
+}
+table {
+  border-collapse: collapse;
+}
+table thead tr th {
+  padding: 20px 0px;
+}
+.cart_image {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+}
+.cart_product_details {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.cart_product_details h4 {
+  text-align: left;
+  margin: 0px;
+  line-height: 19px;
+}
+.cart_product_details p {
+  text-align: left;
+  margin: 0px;
+}
+.cancel_btn {
+  cursor: pointer;
+}
+.order_summary_details {
+  display: flex;
+  justify-content: space-between;
+}
+.shimmer_product_card_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.shimmer_product_card {
+  width: 18.29%;
+  border: 1px solid #f7f7f7;
+  height: 418px;
+  padding: 20px 30px;
+  display: flex;
+
+  flex-direction: column;
+  justify-content: flex-start;
+
+  cursor: pointer;
+}
+.shimmer_img {
+  background-color: #e2e2e2;
+  width: 100%;
+  height: 200px;
+  margin-bottom: 10px;
+}
+.shimmer_star {
+  height: 15px;
+  width: 55%;
+  text-align: left;
+  background-color: #e2e2e2;
+  margin-bottom: 10px;
+}
+.shimmer_product_title {
+  height: 15px;
+  width: 85%;
+  text-align: left;
+  background-color: #e2e2e2;
+  margin-bottom: 10px;
+}
+.shimmer_product_price {
+  height: 15px;
+  width: 15%;
+  text-align: left;
+  background-color: #e2e2e2;
+}
